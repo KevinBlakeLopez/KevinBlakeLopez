@@ -10,9 +10,9 @@ I build software and work to make it reliable and accountable to the people who 
 
 ## Stack
 
-TypeScript and PHP. Vue, React, and Adonis.js.
+TypeScript and PHP. Vue, React, Express, Flask.
 
-I also work with Express, MongoDB, Mongoose, Flask, SQLite, Angular 15, React 19, React Router 7, Next.js, WordPress, and HTMX.
+I also work with Express, MongoDB, Mongoose, Flask, SQLite, Angular, React 19, React Router 8, Next.js, Nuxt.js, WordPress, and HTMX.
 
 ## Public project
 
